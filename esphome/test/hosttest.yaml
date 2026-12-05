@@ -1,0 +1,24 @@
+esphome:
+  name: actest
+host:
+external_components:
+  - source: {type: local, path: components}
+    components: [arcelik_ac]
+logger:
+  level: VERBOSE
+api:
+uart:
+  id: ac_uart
+  port: /dev/ttyACTEST
+  baud_rate: 9600
+climate:
+  - platform: arcelik_ac
+    id: ac
+    name: Air Conditioner
+    uart_id: ac_uart
+    indoor_temperature: {name: Indoor}
+    link_status: {name: Link}
+    on_event:
+      - logger.log:
+          format: "EVENT %s | %s | %s"
+          args: [event.c_str(), detail.c_str(), source.c_str()]

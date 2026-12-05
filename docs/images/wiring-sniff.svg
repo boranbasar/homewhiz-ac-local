@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="430" viewBox="0 0 900 430" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="430" fill="#fff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#222">Passive UART tap between the AC and the stock module</text>
+  <text x="30" y="66" font-size="15" fill="#555">AC unplugged while wiring. Laptop on battery (avoids ground loops). Listen only: never drive the lines.</text>
+  <rect x="30" y="110" width="170" height="240" rx="12" fill="#eceff1" stroke="#90a4ae"/>
+  <text x="115" y="140" font-size="16" text-anchor="middle" font-weight="bold">AC indoor board</text>
+  <text x="115" y="160" font-size="13" text-anchor="middle" fill="#555">blue connector, female</text>
+  <rect x="700" y="110" width="170" height="240" rx="12" fill="#e8f5e9" stroke="#81c784"/>
+  <text x="785" y="140" font-size="16" text-anchor="middle" font-weight="bold">Wi-Fi module</text>
+  <text x="785" y="160" font-size="13" text-anchor="middle" fill="#555">cable, male pins</text>
+  <rect x="330" y="110" width="240" height="240" rx="8" fill="#fafafa" stroke="#bbb"/>
+  <text x="450" y="135" font-size="15" text-anchor="middle" font-weight="bold">breadboard rows</text>
+  <g stroke-width="5" fill="none">
+    <line x1="200" y1="185" x2="700" y2="185" stroke="#d32f2f"/>
+    <line x1="200" y1="235" x2="700" y2="235" stroke="#9e9e9e"/>
+    <line x1="200" y1="285" x2="700" y2="285" stroke="#2e7d32"/>
+    <line x1="200" y1="330" x2="700" y2="330" stroke="#111"/>
+  </g>
+  <g font-size="14">
+    <text x="210" y="178" fill="#d32f2f">red 12 V</text>
+    <text x="210" y="228" fill="#555">white: AC -> module</text>
+    <text x="210" y="278" fill="#2e7d32">green: module -> AC</text>
+    <text x="210" y="323" fill="#111">black GND</text>
+  </g>
+  <g stroke-width="3" fill="none">
+    <path d="M450 235 L450 395" stroke="#9e9e9e"/>
+    <path d="M500 285 L500 395" stroke="#2e7d32"/>
+    <path d="M400 330 L400 395" stroke="#111"/>
+  </g>
+  <rect x="360" y="395" width="180" height="30" rx="6" fill="#263238"/>
+  <text x="450" y="415" font-size="13" fill="#fff" text-anchor="middle">Saleae / USB-TTL RX</text>
+  <text x="580" y="380" font-size="12" fill="#333">GND -> black, CH1 -> white, CH0 -> green</text>
+  <text x="580" y="396" font-size="12" fill="#333">(or one USB-TTL RX per line, 9600 8N1)</text>
+</svg>

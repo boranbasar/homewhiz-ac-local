@@ -1,0 +1,13 @@
+# One Arcelik/Beko HomeWhiz AC. Copy this file per unit and change name / friendly_name / secrets.
+
+substitutions:
+  name: arcelik-ac-living-room
+  friendly_name: Living Room AC
+  # PCB 5401374211: green wire -> R3 -> GPIO17 (ESP TX), white wire -> R4 -> GPIO16 (ESP RX).
+  uart_tx_pin: GPIO17
+  uart_rx_pin: GPIO16
+  api_key: !secret arcelik_ac_api_key
+  ota_password: !secret arcelik_ac_ota_password
+
+packages:
+  common: !include arcelik-ac-common.yaml

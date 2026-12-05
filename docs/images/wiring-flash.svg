@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" font-family="Helvetica, Arial, sans-serif">
+  <rect width="900" height="480" fill="#ffffff"/>
+  <text x="30" y="40" font-size="22" font-weight="bold" fill="#222">USB-TTL adapter (set to 3.3 V) to the 6-pad header</text>
+  <text x="30" y="66" font-size="15" fill="#555">Board held with the ESP32 antenna UP. AC cable (J1) unplugged.</text>
+  <!-- adapter -->
+  <rect x="40" y="110" width="220" height="260" rx="12" fill="#1f4e9c"/>
+  <text x="150" y="140" font-size="17" fill="#fff" text-anchor="middle" font-weight="bold">USB-TTL (3.3 V)</text>
+  <g font-size="16" fill="#fff">
+    <text x="200" y="185" text-anchor="end">GND</text>
+    <text x="200" y="225" text-anchor="end">3V3 / VCC</text>
+    <text x="200" y="265" text-anchor="end">RXD</text>
+    <text x="200" y="305" text-anchor="end">TXD</text>
+  </g>
+  <g fill="#ddd"><circle cx="240" cy="180" r="7"/><circle cx="240" cy="220" r="7"/><circle cx="240" cy="260" r="7"/><circle cx="240" cy="300" r="7"/></g>
+  <!-- header -->
+  <rect x="560" y="120" width="320" height="230" rx="12" fill="#2e7d32"/>
+  <text x="710" y="148" font-size="16" fill="#fff" text-anchor="middle" font-weight="bold">6-pad header (ESP up)</text>
+  <g fill="#d4a017" stroke="#7a5c00" stroke-width="2">
+    <circle cx="620" cy="210" r="16"/><circle cx="710" cy="210" r="16"/><circle cx="800" cy="210" r="16"/>
+    <circle cx="620" cy="290" r="16"/><circle cx="710" cy="290" r="16"/><circle cx="800" cy="290" r="16"/>
+  </g>
+  <g font-size="15" fill="#fff" text-anchor="middle" font-weight="bold">
+    <text x="620" y="182">GND</text><text x="710" y="182">IO0</text><text x="800" y="182">EN</text>
+
+  </g>
+  <g font-size="15" fill="#fff" font-weight="bold">
+    <text x="640" y="296">3V3</text><text x="730" y="296">TXD0</text><text x="820" y="296">RXD0</text>
+  </g>
+  <!-- wires -->
+  <g fill="none" stroke-width="4">
+    <path d="M247 180 C 400 180, 450 210, 604 210" stroke="#111"/>
+    <path d="M247 220 C 380 220, 420 290, 604 290" stroke="#d32f2f"/>
+    <path d="M247 260 C 420 260, 450 420, 560 420 L 690 420 Q 710 420 710 400 L 710 306" stroke="#f9a825"/>
+    <path d="M247 300 C 400 300, 420 440, 540 440 L 780 440 Q 800 440 800 420 L 800 306" stroke="#7b1fa2"/>
+  </g>
+  <path d="M694 210 C 680 240, 650 240, 636 214" fill="none" stroke="#111" stroke-width="3" stroke-dasharray="6 4"/>
+  <text x="30" y="470" font-size="14" fill="#333">Dashed: IO0 bridged to GND while powering up = download mode. EN stays free (touch it to GND = reset).</text>
+</svg>
