@@ -35,6 +35,10 @@ component** that replaces the stock firmware, so the AC shows up in Home Assista
 - Raw diagnostic sensors for still-undecoded fields (fan rpm, coil/outdoor temperatures) and an event for
   frames the component does not understand, to help decode the rest.
 
+> [!TIP]
+> **Don't want to flash?** The stock module already serves a local JSON socket on port 1906 that can read and
+> write the AC, no cloud needed. See [local control of a stock module](docs/07-local-tcp.md).
+
 Tested on an Arcelik 9000 BTU R32 indoor unit (model family 09326 A) with module PCB **5401374211**
 (kit P/N 5401397810), ESPHome 2026.11.2 / ESP-IDF 5.5.6.
 
@@ -61,6 +65,7 @@ You can always go back: write your backup to restore the stock HomeWhiz firmware
 | 4 | [Protocol: framing, CRC, TLV fields, command map](docs/04-protocol.md) |
 | 5 | [What the stock firmware revealed](docs/05-firmware-analysis.md) |
 | 6 | [ESPHome component: build, flash, install, pairing, Home Assistant migration](docs/06-esphome.md) |
+| 7 | [Local control of a stock module over the LAN (no flashing)](docs/07-local-tcp.md) |
 
 Tools: [`tools/`](tools/) has a frame decoder/builder, the CRC search script, Saleae capture and packet
 grouping scripts. [`esphome/test/`](esphome/test/) has a fake AC on a pseudo-terminal for testing the
